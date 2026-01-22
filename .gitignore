@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Outputs
+outputs/*.png
+!outputs/.gitkeep
+
+# Archives (開発中のテストファイル)
+archive/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.temp

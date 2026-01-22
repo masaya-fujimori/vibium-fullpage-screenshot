@@ -1,0 +1,17 @@
+{
+  "name": "20260122_vimiumtest",
+  "version": "1.0.0",
+  "main": "hello.js",
+  "dependencies": {
+    "sharp": "^0.34.5",
+    "vibium": "^0.1.4",
+    "ws": "^8.19.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
